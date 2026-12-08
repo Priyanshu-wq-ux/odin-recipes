@@ -7,7 +7,7 @@ A simple recipe website built as part of [The Odin Project](https://www.theodinp
 
 ## Features & Recipes Included
 - A main index page linking to individual recipe pages
-- Recipes for Butter Chicken, CMP, and Pad Thai with descriptions, ingredient lists, and step-by-step cooking instructions
+- Recipes for Butter Chicken, Classic Margherita Pizza, and Pad Thai with descriptions, ingredient lists, and step-by-step cooking instructions
 
 ## Skills Demonstrated
 - Structuring web pages with semantic HTML (`<!DOCTYPE html>`, headings, paragraphs, images, and relative links)
